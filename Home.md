@@ -13,5 +13,11 @@ class CheckNumbers(unittest.TestCase):
 if __name__ == "__main__":
     unittest.main()
 ```
+This code simply subclasses the `TestCase` class and adds a method that calls the `TestCase.assertEquals` method. This method will either succeed or raise an exception, depending on whether the two parameters are equal.
+
+
+
+
+
 
 
