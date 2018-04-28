@@ -67,5 +67,5 @@ if __name__ == "__main__":
     while (True):
         pass
 ```
-* P.S. 根據 python 官方文件，thread module在 python 3.0 已經改為 __thread，可是還是建議使用高階的 threading module
+* P.S. 根據 python 官方文件，`thread` module在 python 3.0 已經改為 `__thread`，可是還是建議使用高階的 threading module
 * https://www.zhihu.com/question/19751023 python2和python3的換行問題,`\r\n`還是`\n`
