@@ -1,5 +1,6 @@
-(https://openhome.cc/Gossip/JavaGossip-V2/ThreadSynchronized.htm "multi-thread 裡的 synchrnization (同步) 介紹")
-(http://skiesblog.blogspot.tw/2010/01/threading-in-python.html " multi-thread python implementation")
+* https://openhome.cc/Gossip/JavaGossip-V2/ThreadSynchronized.htm multi-thread 裡的 synchrnization (同步) 介紹
+
+* http://skiesblog.blogspot.tw/2010/01/threading-in-python.html multi-thread python implementation
 
 `thread` module
 ===============
@@ -66,4 +67,5 @@ if __name__ == "__main__":
     while (True):
         pass
 ```
+* P.S. 根據 python 官方文件，thread module在 python 3.0 已經改為 __thread，可是還是建議使用高階的 threading module
 
