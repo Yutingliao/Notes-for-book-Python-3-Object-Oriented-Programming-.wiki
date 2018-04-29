@@ -1,0 +1,1 @@
+Python `subprocess` package 介紹 : http://www.reader.idv.tw/2014/09/subprocess.html
